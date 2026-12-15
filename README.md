@@ -129,7 +129,6 @@ Real values must never be committed. See `backend/.env.example` for the full lis
 | `SUPABASE_URL` | Supabase project URL |
 | `SUPABASE_ANON_KEY` | Public Supabase key |
 | `ESEWA_MERCHANT_ID` | eSewa test merchant ID |
-| `KHALTI_SECRET_KEY` | Khalti test secret key |
 | `SMTP_HOST` | Email server for notifications |
 
 ## Running tests

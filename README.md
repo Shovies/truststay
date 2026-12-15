@@ -53,7 +53,7 @@ The price signal scores zero when fewer than five comparable listings exist, and
 | Database | PostgreSQL |
 | Authentication | Supabase Auth (authentication only) |
 | Document checks | Tesseract.js (OCR), blockhash-core (perceptual hashing) |
-| Payments | eSewa and Khalti (sandbox) |
+| Payments | eSewa (sandbox) |
 | Maps | Leaflet.js with OpenStreetMap |
 | Email | Nodemailer |
 | Hosting | Cloudflare Pages (frontend), Render (backend), Supabase (database) |
